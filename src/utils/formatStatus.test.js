@@ -3,7 +3,7 @@ import { describe, it, expect } from 'vitest'
 import { formatStatus } from './formatStatus'
 
 describe('formatStatus', () => {
-  it('перекладає Alive', () => {
+  it('коректно перекладає статус Alive', () => {
     expect(formatStatus('Alive')).toBe('Живий')
   })
 
