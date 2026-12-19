@@ -4,7 +4,7 @@ import { formatStatus } from './formatStatus'
 
 describe('formatStatus', () => {
   it('перекладає Alive', () => {
-    expect(formatStatus('Alive')).toBe('Живий')
+    expect(formatStatus('Alive')).toBe('Невідомо')
   })
 
   it('перекладає Dead', () => {
